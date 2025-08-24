@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="card">
+    <text class="text-center">欢迎使用小程序</text>
+    <view class="mt-20">
+      <input class="input" placeholder="请输入内容" bindinput="onInput" value="{{inputValue}}" />
+      <button class="btn-primary mt-20" bindtap="onSubmit">提交</button>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{list.length > 0}}">
+    <text>数据列表：</text>
+    <view wx:for="{{list}}" wx:key="index" class="mt-20">
+      <text>{{index + 1}}. {{item.content}} ({{item.time}})</text>
+    </view>
+  </view>
+</view>
